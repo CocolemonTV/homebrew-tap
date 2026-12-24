@@ -1,9 +1,9 @@
 cask "pureblood-and-prejudice" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.3.3"
-  sha256 arm:   "68d021fe50b6272ac59a9923013745a17172c2e5e6c8af0459686566dbdb233c",
-         intel: "06ceb3f15f430af7c79d22f273d7f67af214331ac80e7dbe1c27c6a7812ccebc"
+  version "0.3.4"
+  sha256 arm:   "7805e961a22593a01a7c990aa82c406afc74e6a1ac2f3fd4c9db41f09c908a14",
+         intel: "21a7f2433d2d8932eddf7db5448b92f579428ca168f1bdd02602f81fa93f0408"
 
   url "https://github.com/CocolemonTV/pureblood-and-prejudice-releases/releases/download/v#{version}/Pureblood-and-Prejudice-#{version}-mac-#{arch}.dmg"
   name "Pureblood & Prejudice"
